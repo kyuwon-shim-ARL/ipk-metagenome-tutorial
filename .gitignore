@@ -10,3 +10,7 @@ card/
 card-data.tar.bz2
 proteins.faa*
 hits.tsv
+
+# distribution / working artifacts
+*.bundle
+.lit_verification.md
