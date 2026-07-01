@@ -1,5 +1,9 @@
 # Metagenome AMR Drug-Discovery Tutorial — team handoff
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kyuwon-shim-ARL/ipk-metagenome-tutorial/blob/master/metagenome_AMR_drug_discovery_tutorial.ipynb)
+
+**▶ One-click demo:** click the badge — the notebook opens live in Google Colab. `Runtime → Run all` executes it (~9 s of downloads); **outputs are pre-saved in the committed notebook, so it also renders results without running.**
+
 **Session:** "Metagenome-based Understanding & Exploiting Resistance Genes for New Drug Targets"
 **When:** Thu Aug 27, 10:30–12:00 (90 min) · **Audience:** non-computational drug-discovery scientists
 **Status:** ✅ **BASELINE — verified, runnable.** Use this as the starting point; branch off `baseline-v0.1`.
