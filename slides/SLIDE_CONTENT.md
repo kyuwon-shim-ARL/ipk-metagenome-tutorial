@@ -100,10 +100,10 @@
 
 ---
 
-## Slide 12 — The demo in 3 steps
-**KEY MESSAGE:** Find resistance genes in three simple steps: get proteins → search a database → read the profile.
-- 1) Get real proteins from a public genome. 2) Compare them to CARD. 3) Turn matches into a resistance profile.
-- **FIGURE:** `[PLACEHOLDER: 3-step strip]` — proteins → magnifying glass over database → bar chart. Source: design.
+## Slide 12 — The whole data flow, with our real numbers (HERO FIGURE)
+**KEY MESSAGE:** One public proteome → two questions (what resists? / what's a selective target?) → concrete outputs — all in seconds.
+- INPUT: 5,779 proteins (NCBI GCF_000240185.1). PROCESS: DIAMOND vs CARD / vs human. OUTPUT: 107 AMR genes (KPC-2…) / 87.5% no-human-homolog.
+- **FIGURE:** `figures/fig0_dataflow_IPO.png` ✅ **REAL, HIGH-FIDELITY.** Input→Process→Output diagram with actual accessions, commands, counts, gene names, and the BGC teaser track. **This is the anchor figure of the demo — reuse a simplified copy at Slide 6.**
 
 ---
 
@@ -214,8 +214,9 @@
 |---|---|---|
 | 15 | `figures/fig1_resistome_by_class.png` | ✅ real, included |
 | 17 | `figures/fig2_mechanisms.png` | ✅ real, included |
+| 12 | `figures/fig0_dataflow_IPO.png` | ✅ real, high-fidelity IPO data-flow (anchor figure) |
 | 20 | `figures/fig3_target_triage.png` | ✅ real, included (subtractive-genomics result) |
-| 6 | pipeline funnel | build from notebook Part 2 ASCII |
+| 6 | pipeline funnel | simplify from `fig0_dataflow_IPO.png` (drop the command detail) |
 | 19 | antiSMASH result | ⚠️ presenter screenshots live (cannot be auto-generated headlessly) |
 | 2,3,5,7–14,16,18,20b,21–23 | placeholders | descriptions above; generate or screenshot from named public sources |
 
