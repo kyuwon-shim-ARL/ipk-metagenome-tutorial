@@ -32,7 +32,10 @@
 - **Reproducible:** run the notebook top-to-bottom on Colab. Same numbers.
 
 ## How to run
-1. Open the notebook in Google Colab (Ubuntu runtime, no GPU needed).
+0. **Easiest — one click:** open the live Colab link (or scan `slides/figures/colab_qr.png`):
+   `https://colab.research.google.com/github/kyuwon-shim-ARL/ipk-metagenome-tutorial/blob/master/metagenome_AMR_drug_discovery_tutorial.ipynb`
+   Outputs are pre-saved, so results show immediately; `Runtime → Run all` re-runs live (~9 s).
+1. Or open the notebook in Google Colab (Ubuntu runtime, no GPU needed).
 2. Run cells top to bottom. Heavy steps checkpoint; re-running is instant.
 3. To persist across a disconnect, set `USE_DRIVE = True` in cell 2b.
 4. Offline / download failure → §3.4 auto-loads the embedded real results. The demo still completes.

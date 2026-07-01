@@ -198,10 +198,13 @@
 
 ---
 
-## Slide 23 — Resources
-**KEY MESSAGE:** Everything shown today is free and public.
-- CARD (card.mcmaster.ca) · MGnify (ebi.ac.uk/metagenomics) · antiSMASH · NCBI · the Colab notebook (link/QR).
-- **FIGURE:** `[PLACEHOLDER: logo wall + QR]` — tool logos + a QR to the notebook. Source: design.
+## Slide 23 — Resources (scan to run it yourself)
+**KEY MESSAGE:** Everything shown today is free, public, and one click away.
+- **▸ Run the whole demo now:** scan the QR (or open the link) → the notebook opens live in Google Colab, results already visible.
+- Colab link: `https://colab.research.google.com/github/kyuwon-shim-ARL/ipk-metagenome-tutorial/blob/master/metagenome_AMR_drug_discovery_tutorial.ipynb`
+- Source repo: `github.com/kyuwon-shim-ARL/ipk-metagenome-tutorial`
+- Tools used: CARD (card.mcmaster.ca) · MGnify (ebi.ac.uk/metagenomics) · antiSMASH · NCBI · UniProt.
+- **FIGURE:** `figures/colab_qr.png` ✅ **REAL QR** → opens the live Colab notebook. Place it large; add tool logos around it.
 
 ---
 
@@ -219,6 +222,7 @@
 | 15 | `figures/fig1_resistome_by_class.png` | ✅ real, included |
 | 17 | `figures/fig2_mechanisms.png` | ✅ real, included |
 | 12 | `figures/fig0_dataflow_IPO.png` | ✅ real, high-fidelity IPO data-flow (anchor figure) |
+| 23 | `figures/colab_qr.png` | ✅ real QR → live Colab notebook |
 | 20 | `figures/fig3_target_triage.png` | ✅ real, included (subtractive-genomics result) |
 | 6 | pipeline funnel | simplify from `fig0_dataflow_IPO.png` (drop the command detail) |
 | 19 | antiSMASH result | ⚠️ presenter screenshots live (cannot be auto-generated headlessly) |
