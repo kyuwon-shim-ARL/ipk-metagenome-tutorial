@@ -5,6 +5,7 @@
 **Design rules used here:**
 - **One claim per slide** (the bold KEY MESSAGE is the whole point of the slide).
 - **Plain language** — no jargon without a one-line translation.
+- **MANDATORY — every data/technical slide carries BOTH the concrete value AND a `▸ In plain words:` line** right next to it (e.g. "5,056/5,779 = 87.5%" → "most of the bug's parts don't exist in us"). The anchor figure `fig0_dataflow_IPO.png` bakes this in (yellow = the plain-words version of each box). Do not show a number or command without its plain-words twin.
 - **Every slide names a FIGURE** — either a real asset in `figures/` or a `[PLACEHOLDER]` with a description + a suggested public source. Wire the real ones; generate/collect the placeholders.
 
 **Suggested timing:** Slides 1–10 lecture (~35 min) · 11–18 live demo (~40 min) · 19–24 wrap + Q&A (~15 min).
@@ -103,7 +104,8 @@
 ## Slide 12 — The whole data flow, with our real numbers (HERO FIGURE)
 **KEY MESSAGE:** One public proteome → two questions (what resists? / what's a selective target?) → concrete outputs — all in seconds.
 - INPUT: 5,779 proteins (NCBI GCF_000240185.1). PROCESS: DIAMOND vs CARD / vs human. OUTPUT: 107 AMR genes (KPC-2…) / 87.5% no-human-homolog.
-- **FIGURE:** `figures/fig0_dataflow_IPO.png` ✅ **REAL, HIGH-FIDELITY.** Input→Process→Output diagram with actual accessions, commands, counts, gene names, and the BGC teaser track. **This is the anchor figure of the demo — reuse a simplified copy at Slide 6.**
+- **▸ In plain words:** *give the computer one superbug's parts list; it answers two questions — "what already resists our drugs?" and "which parts could we safely attack?" — in seconds.*
+- **FIGURE:** `figures/fig0_dataflow_IPO.png` ✅ **REAL, HIGH-FIDELITY + PLAIN-LANGUAGE.** Input→Process→Output with actual accessions, commands, counts, gene names — and **every box has a yellow "In plain words" translation**. Anchor figure of the demo; reuse a simplified copy at Slide 6.
 
 ---
 
@@ -126,6 +128,7 @@
 ## Slide 15 — The result (headline figure)
 **KEY MESSAGE:** In under one second we found 107 resistance genes across the drug classes that matter.
 - Cephalosporins, penicillins, fluoroquinolones, carbapenems, aminoglycosides… all represented.
+- **▸ In plain words:** *we scanned the bug's 5,779 parts and found 107 that are known "shields" against antibiotics — sorted by which drug they block.*
 - **FIGURE:** `figures/fig1_resistome_by_class.png` ✅ **REAL — from our verified run.** Bar chart of hits per drug class.
 
 ---
@@ -167,6 +170,7 @@
 **KEY MESSAGE:** ~87% of this superbug's proteins have **no human counterpart** — a huge selective target space, and the validated essential targets sit right in it.
 - Method = **subtractive genomics** (a real, published approach): pathogen proteins − human homologs → selective pool; intersect with essential genes.
 - Real result: **5,056 / 5,779 proteins have no human homolog.** FtsZ, MurA, LpxC, FabI, Alr, DdlB = all human-absent (selective). **GyrB has a human homolog** → explains gyrase-inhibitor toxicity risk.
+- **▸ In plain words:** *most of the bug's parts don't exist in us — so hitting them is unlikely to hurt the patient. The parts it can't live without AND that we don't share are the ideal drug targets.*
 - **FIGURE:** `figures/fig3_target_triage.png` ✅ **REAL — from our verified DIAMOND-vs-human run.** Donut (selectivity %) + validated-target selectivity bars.
 
 ---
