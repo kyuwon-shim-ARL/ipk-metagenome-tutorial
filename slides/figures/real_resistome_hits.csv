@@ -1,0 +1,108 @@
+query,gene,AMR Gene Family,Drug Class,Resistance Mechanism,pident,evalue
+YP_005220841.1,CTX-M-14,CTX-M beta-lactamase,cephalosporin,antibiotic inactivation,100.0,4.1300000000000005e-198
+YP_005220932.1,dfrA35,trimethoprim resistant dihydrofolate reductase dfr,diaminopyrimidine antibiotic,antibiotic target replacement,40.8,1.88e-25
+YP_005221002.1,TEM-1,TEM beta-lactamase,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,100.0,4.78e-208
+YP_005221003.1,rmtB,16S rRNA methyltransferase (G1405),aminoglycoside antibiotic,antibiotic target alteration,100.0,4.37e-182
+YP_005221011.1,tet(G),major facilitator superfamily (MFS) antibiotic efflux pump,tetracycline antibiotic,antibiotic efflux,94.6,2.72e-260
+YP_005221014.1,cmlA9,major facilitator superfamily (MFS) antibiotic efflux pump,phenicol antibiotic,antibiotic efflux,100.0,3.86e-278
+YP_005221016.1,qacEdelta1,major facilitator superfamily (MFS) antibiotic efflux pump,disinfecting agents and antiseptics,antibiotic efflux,100.0,1.88e-78
+YP_005221017.1,aadA2,ANT(3''),aminoglycoside antibiotic,antibiotic inactivation,100.0,5.31e-187
+YP_005221020.1,dfrA12,trimethoprim resistant dihydrofolate reductase dfr,,antibiotic target replacement,97.2,1.3799999999999999e-98
+YP_005221024.1,AAC(3)-IId,AAC(3),aminoglycoside antibiotic,antibiotic inactivation,100.0,2.05e-174
+YP_005221032.1,TEM-1,TEM beta-lactamase,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,100.0,4.78e-208
+YP_005221034.1,APH(6)-Id,APH(6),aminoglycoside antibiotic,antibiotic inactivation,99.6,1e-205
+YP_005221035.1,APH(3'')-Ib,APH(3''),aminoglycoside antibiotic,antibiotic inactivation,99.6,5.59e-202
+YP_005221036.1,sul2,sulfonamide resistant sul,sulfonamide antibiotic,antibiotic target replacement,100.0,3.84e-186
+YP_005221079.1,CTX-M-14,CTX-M beta-lactamase,cephalosporin,antibiotic inactivation,100.0,2.64e-203
+YP_005224371.1,cpxA,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminocoumarin antibiotic;aminoglycoside antibiotic,antibiotic efflux,93.4,5.84e-308
+YP_005224372.1,Paer_CpxR,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminocoumarin antibiotic;aminoglycoside antibiotic;carbapenem;cephalosporin;diaminopyrimidine antibiotic;fluoroquinolone antibiotic;macrolide antibiotic;monobactam;penicillin beta-lactam;peptide antibiotic;phenicol antibiotic;sulfonamide antibiotic;tetracycline antibiotic,antibiotic efflux,48.7,9.95e-67
+YP_005224501.1,Bado_rpoB_RIF,rifamycin-resistant beta-subunit of RNA polymerase (rpoB),rifamycin antibiotic,antibiotic target alteration;antibiotic target replacement,44.6,0.0
+YP_005224524.1,TxR,ATP-binding cassette (ABC) antibiotic efflux pump,tetracycline antibiotic,antibiotic efflux,40.0,4.4899999999999997e-69
+YP_005224602.1,ramA,General Bacterial Porin with reduced permeability to beta-lactams;resistance-nodulation-cell division (RND) antibiotic efflux pump,carbapenem;cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;monobactam;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux;reduced permeability to antibiotic,49.5,1.68e-33
+YP_005224603.1,Paer_soxR,ATP-binding cassette (ABC) antibiotic efflux pump;major facilitator superfamily (MFS) antibiotic efflux pump,cephalosporin;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux;antibiotic target alteration,64.5,3.81e-62
+YP_005224695.1,ykkD,small multidrug resistance (SMR) antibiotic efflux pump,aminoglycoside antibiotic;phenicol antibiotic;tetracycline antibiotic,antibiotic efflux,44.7,1.01e-14
+YP_005224884.1,smeF,resistance-nodulation-cell division (RND) antibiotic efflux pump,fluoroquinolone antibiotic;macrolide antibiotic;phenicol antibiotic;tetracycline antibiotic,antibiotic efflux,40.9,2.46e-99
+YP_005224903.1,FosA6,fosfomycin thiol transferase,phosphonic acid antibiotic,antibiotic inactivation,97.8,5.14e-101
+YP_005224913.1,mdtM,major facilitator superfamily (MFS) antibiotic efflux pump,disinfecting agents and antiseptics;fluoroquinolone antibiotic;lincosamide antibiotic;nucleoside antibiotic;phenicol antibiotic,antibiotic efflux,76.1,8.01e-224
+YP_005224999.1,TaeA,ATP-binding cassette (ABC) antibiotic efflux pump,pleuromutilin antibiotic,antibiotic efflux,40.7,5.84e-116
+YP_005225006.1,smeR,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminoglycoside antibiotic;cephalosporin;penicillin beta-lactam,antibiotic efflux,45.0,1.5199999999999999e-55
+YP_005225057.1,dfrA3,trimethoprim resistant dihydrofolate reductase dfr,diaminopyrimidine antibiotic,antibiotic target replacement,52.5,1.95e-53
+YP_005225063.1,LptD,ATP-binding cassette (ABC) antibiotic efflux pump,aminocoumarin antibiotic;carbapenem;peptide antibiotic;rifamycin antibiotic,antibiotic efflux,100.0,0.0
+YP_005225097.1,leuO,major facilitator superfamily (MFS) antibiotic efflux pump,disinfecting agents and antiseptics;nucleoside antibiotic,antibiotic efflux,83.4,1.8999999999999997e-189
+YP_005225317.1,Kpne_OmpK37,General Bacterial Porin with reduced permeability to beta-lactams,carbapenem;cephalosporin;monobactam;penicillin beta-lactam,reduced permeability to antibiotic,60.3,9.89e-155
+YP_005225363.1,mdtG,major facilitator superfamily (MFS) antibiotic efflux pump,phosphonic acid antibiotic,antibiotic efflux,61.2,2.2900000000000002e-157
+YP_005225398.1,YajC,resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycopeptide antibiotic;glycylcycline;oxazolidinone antibiotic;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,47.8,8.91e-29
+YP_005225488.1,acrB,resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,91.5,0.0
+YP_005225489.1,Kpne_acrA,resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,95.2,3.6800000000000005e-259
+YP_005225505.1,rosB,major facilitator superfamily (MFS) antibiotic efflux pump,peptide antibiotic,antibiotic efflux,73.5,1.8e-262
+YP_005225508.1,rosA,major facilitator superfamily (MFS) antibiotic efflux pump,peptide antibiotic,antibiotic efflux,73.2,1.0500000000000001e-184
+YP_005225689.1,ramA,General Bacterial Porin with reduced permeability to beta-lactams;resistance-nodulation-cell division (RND) antibiotic efflux pump,carbapenem;cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;monobactam;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux;reduced permeability to antibiotic,92.0,9.45e-78
+YP_005225694.1,mdsB,resistance-nodulation-cell division (RND) antibiotic efflux pump,carbapenem;cephalosporin;monobactam;penicillin beta-lactam;phenicol antibiotic,antibiotic efflux,41.9,1.0799999999999999e-254
+YP_005225846.1,kdpE,kdpDE,aminoglycoside antibiotic,antibiotic efflux,84.8,6.72e-139
+YP_005225935.1,eptA,pmr phosphoethanolamine transferase,peptide antibiotic,antibiotic target alteration,70.8,1.34e-283
+YP_005226009.1,Ecol_mdfA,major facilitator superfamily (MFS) antibiotic efflux pump,disinfecting agents and antiseptics;phenicol antibiotic;tetracycline antibiotic,antibiotic efflux,85.6,9.82e-252
+YP_005226068.1,vanR_in_vanF_cl,glycopeptide resistance gene cluster;vanR,glycopeptide antibiotic,antibiotic target alteration,41.2,3.2899999999999996e-60
+YP_005226090.1,macB,ATP-binding cassette (ABC) antibiotic efflux pump,macrolide antibiotic,antibiotic efflux,51.4,3.8600000000000004e-208
+YP_005226121.1,msbA,ATP-binding cassette (ABC) antibiotic efflux pump,nitroimidazole antibiotic,antibiotic efflux,91.9,0.0
+YP_005226137.1,Kpne_OmpK37,General Bacterial Porin with reduced permeability to beta-lactams,carbapenem;cephalosporin;monobactam;penicillin beta-lactam,reduced permeability to antibiotic,54.3,1.25e-84
+YP_005226138.1,Kpne_OmpK37,General Bacterial Porin with reduced permeability to beta-lactams,carbapenem;cephalosporin;monobactam;penicillin beta-lactam,reduced permeability to antibiotic,65.7,3.8099999999999994e-54
+YP_005226165.1,OmpA,General Bacterial Porin with reduced permeability to peptide antibiotics,peptide antibiotic,reduced permeability to antibiotic,99.5,1.07e-264
+YP_005226243.1,mdtG,major facilitator superfamily (MFS) antibiotic efflux pump,phosphonic acid antibiotic,antibiotic efflux,86.8,1.3399999999999999e-241
+YP_005226254.1,mdtH,major facilitator superfamily (MFS) antibiotic efflux pump,fluoroquinolone antibiotic,antibiotic efflux,85.5,9.19e-253
+YP_005226367.1,adeL,resistance-nodulation-cell division (RND) antibiotic efflux pump,fluoroquinolone antibiotic;tetracycline antibiotic,antibiotic efflux,41.2,6.37e-78
+YP_005226456.1,Abau_AbaQ,major facilitator superfamily (MFS) antibiotic efflux pump,fluoroquinolone antibiotic,antibiotic efflux,40.9,6.13e-117
+YP_005226507.1,norB,major facilitator superfamily (MFS) antibiotic efflux pump,fluoroquinolone antibiotic,antibiotic efflux,51.1,1.71e-155
+YP_005226652.1,Kpne_OmpK37,General Bacterial Porin with reduced permeability to beta-lactams,carbapenem;cephalosporin;monobactam;penicillin beta-lactam,reduced permeability to antibiotic,94.3,2.6e-268
+YP_005226725.1,ParR,Outer Membrane Porin (Opr);resistance-nodulation-cell division (RND) antibiotic efflux pump,aminoglycoside antibiotic;carbapenem;cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;macrolide antibiotic;monobactam;penicillin beta-lactam;phenicol antibiotic;tetracycline antibiotic,antibiotic efflux;reduced permeability to antibiotic,46.6,2.33e-69
+YP_005226774.1,Kpne_KpnE,small multidrug resistance (SMR) antibiotic efflux pump,aminoglycoside antibiotic;cephalosporin;disinfecting agents and antiseptics;macrolide antibiotic;peptide antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,99.2,2.0600000000000003e-73
+YP_005226775.1,Kpne_KpnF,small multidrug resistance (SMR) antibiotic efflux pump,aminoglycoside antibiotic;cephalosporin;disinfecting agents and antiseptics;macrolide antibiotic;peptide antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,100.0,1.85e-73
+YP_005226822.1,SHV-11,SHV beta-lactamase,cephalosporin;penicillin beta-lactam,antibiotic inactivation,100.0,1.04e-202
+YP_005226847.1,marA,General Bacterial Porin with reduced permeability to beta-lactams;resistance-nodulation-cell division (RND) antibiotic efflux pump,carbapenem;cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;monobactam;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux;reduced permeability to antibiotic,93.5,9.15e-84
+YP_005227147.1,Abau_AmvA,major facilitator superfamily (MFS) antibiotic efflux pump,disinfecting agents and antiseptics;macrolide antibiotic,antibiotic efflux,53.1,3.25e-161
+YP_005227282.1,hmrM,multidrug and toxic compound extrusion (MATE) transporter,disinfecting agents and antiseptics;fluoroquinolone antibiotic,antibiotic efflux,43.7,1.15e-127
+YP_005227343.1,adeB,resistance-nodulation-cell division (RND) antibiotic efflux pump,glycylcycline;tetracycline antibiotic,antibiotic efflux,59.7,0.0
+YP_005227346.1,adeR,resistance-nodulation-cell division (RND) antibiotic efflux pump,glycylcycline;tetracycline antibiotic,antibiotic efflux,47.9,1.21e-65
+YP_005227375.1,mdtM,major facilitator superfamily (MFS) antibiotic efflux pump,disinfecting agents and antiseptics;fluoroquinolone antibiotic;lincosamide antibiotic;nucleoside antibiotic;phenicol antibiotic,antibiotic efflux,59.8,4.29e-173
+YP_005227434.1,MexK,,macrolide antibiotic;tetracycline antibiotic,,42.0,1.1799999999999999e-260
+YP_005227498.1,H-NS,major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic;penicillin beta-lactam;tetracycline antibiotic,antibiotic efflux,89.6,9.13e-80
+YP_005227735.1,sdiA,resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,66.7,1.1700000000000001e-121
+YP_005227753.1,Kpne_OmpK37,General Bacterial Porin with reduced permeability to beta-lactams,carbapenem;cephalosporin;monobactam;penicillin beta-lactam,reduced permeability to antibiotic,69.6,3.06e-190
+YP_005227756.1,adeL,resistance-nodulation-cell division (RND) antibiotic efflux pump,fluoroquinolone antibiotic;tetracycline antibiotic,antibiotic efflux,44.6,1.01e-83
+YP_005227805.1,MdtK,multidrug and toxic compound extrusion (MATE) transporter,fluoroquinolone antibiotic,antibiotic efflux,83.3,2.82e-289
+YP_005227854.1,ugd,pmr phosphoethanolamine transferase,peptide antibiotic,antibiotic target alteration,83.0,4.18e-235
+YP_005227886.1,mdtA,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminocoumarin antibiotic,antibiotic efflux,78.6,1.07e-215
+YP_005227887.1,mdtB,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminocoumarin antibiotic,antibiotic efflux,90.1,0.0
+YP_005227888.1,mdtC,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminocoumarin antibiotic,antibiotic efflux,91.6,0.0
+YP_005227891.1,smeR,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminoglycoside antibiotic;cephalosporin;penicillin beta-lactam,antibiotic efflux,57.2,1.2100000000000001e-85
+YP_005227938.1,MdtQ,Outer Membrane Porin (Opr),carbapenem;cephalosporin;monobactam;penicillin beta-lactam,reduced permeability to antibiotic,100.0,0.0
+YP_005227997.1,YojI,ATP-binding cassette (ABC) antibiotic efflux pump,peptide antibiotic,antibiotic efflux,84.1,0.0
+YP_005228001.1,Kpne_OmpK37,General Bacterial Porin with reduced permeability to beta-lactams,carbapenem;cephalosporin;monobactam;penicillin beta-lactam,reduced permeability to antibiotic,69.9,6.18e-184
+YP_005228174.1,acrD,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminoglycoside antibiotic,antibiotic efflux,91.0,0.0
+YP_005228370.1,H-NS,major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic;penicillin beta-lactam;tetracycline antibiotic,antibiotic efflux,53.3,3.67e-33
+YP_005228387.1,emrR,major facilitator superfamily (MFS) antibiotic efflux pump,fluoroquinolone antibiotic,antibiotic efflux,92.6,6.96e-117
+YP_005228389.1,Kpne_KpnG,major facilitator superfamily (MFS) antibiotic efflux pump,aminoglycoside antibiotic;carbapenem;cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic;penicillin beta-lactam;peptide antibiotic,antibiotic efflux,99.7,9.37e-272
+YP_005228390.1,Kpne_KpnH,major facilitator superfamily (MFS) antibiotic efflux pump,aminoglycoside antibiotic;carbapenem;cephalosporin;fluoroquinolone antibiotic;macrolide antibiotic;penicillin beta-lactam;peptide antibiotic,antibiotic efflux,93.4,0.0
+YP_005228399.1,rsmA,resistance-nodulation-cell division (RND) antibiotic efflux pump,diaminopyrimidine antibiotic;fluoroquinolone antibiotic;phenicol antibiotic,antibiotic efflux,81.0,7.81e-19
+YP_005228419.1,Rv2856,metal transporters with antibiotic efflux,aminoglycoside antibiotic;fluoroquinolone antibiotic;isoniazid-like antibiotic,antibiotic efflux,44.6,1.0600000000000001e-77
+YP_005228666.1,mdtN,major facilitator superfamily (MFS) antibiotic efflux pump,disinfecting agents and antiseptics;nucleoside antibiotic,antibiotic efflux,61.6,6.56e-136
+YP_005228668.1,mdtP,major facilitator superfamily (MFS) antibiotic efflux pump,disinfecting agents and antiseptics;nucleoside antibiotic,antibiotic efflux,49.8,7.15e-147
+YP_005228876.1,TolC,ATP-binding cassette (ABC) antibiotic efflux pump;major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump,aminocoumarin antibiotic;aminoglycoside antibiotic;carbapenem;cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;macrolide antibiotic;penicillin beta-lactam;peptide antibiotic;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,81.5,7.86e-274
+YP_005228890.1,bacA,undecaprenyl pyrophosphate related proteins,peptide antibiotic,antibiotic target alteration,89.4,1.81e-174
+YP_005228910.1,evgA,major facilitator superfamily (MFS) antibiotic efflux pump;resistance-nodulation-cell division (RND) antibiotic efflux pump,fluoroquinolone antibiotic;macrolide antibiotic;penicillin beta-lactam;tetracycline antibiotic,antibiotic efflux,66.7,3.92e-93
+YP_005229026.1,sul4,sulfonamide resistant sul,sulfonamide antibiotic,antibiotic target replacement,42.0,1.4499999999999999e-67
+YP_005229125.1,AcrS,resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,53.5,1.26e-74
+YP_005229126.1,AcrE,resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;fluoroquinolone antibiotic;penicillin beta-lactam,antibiotic efflux,76.5,2.4399999999999997e-196
+YP_005229127.1,AcrF,resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;fluoroquinolone antibiotic;penicillin beta-lactam,antibiotic efflux,86.4,0.0
+YP_005229194.1,CRP,resistance-nodulation-cell division (RND) antibiotic efflux pump,fluoroquinolone antibiotic;macrolide antibiotic;penicillin beta-lactam,antibiotic efflux,99.0,7.91e-151
+YP_005229227.1,ParR,Outer Membrane Porin (Opr);resistance-nodulation-cell division (RND) antibiotic efflux pump,aminoglycoside antibiotic;carbapenem;cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;macrolide antibiotic;monobactam;penicillin beta-lactam;phenicol antibiotic;tetracycline antibiotic,antibiotic efflux;reduced permeability to antibiotic,42.0,5.64e-57
+YP_005229298.1,ArnT,pmr phosphoethanolamine transferase,peptide antibiotic,antibiotic target alteration,99.6,0.0
+YP_005229300.1,arnA,pmr phosphoethanolamine transferase,peptide antibiotic,antibiotic target alteration,69.8,0.0
+YP_005229301.1,PmrF,pmr phosphoethanolamine transferase,peptide antibiotic,antibiotic target alteration,86.5,3.05e-196
+YP_005229327.1,adeL,resistance-nodulation-cell division (RND) antibiotic efflux pump,fluoroquinolone antibiotic;tetracycline antibiotic,antibiotic efflux,41.0,1.37e-73
+YP_005229362.1,eptB,pmr phosphoethanolamine transferase,peptide antibiotic,antibiotic target alteration,99.5,0.0
+YP_005229502.1,Rv1877,major facilitator superfamily (MFS) antibiotic efflux pump,fluoroquinolone antibiotic,antibiotic efflux,41.3,1.44e-115
+YP_005229508.1,AcrE,resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;fluoroquinolone antibiotic;penicillin beta-lactam,antibiotic efflux,52.0,2.26e-103
+YP_005229509.1,acrB,resistance-nodulation-cell division (RND) antibiotic efflux pump,cephalosporin;disinfecting agents and antiseptics;fluoroquinolone antibiotic;glycylcycline;penicillin beta-lactam;phenicol antibiotic;rifamycin antibiotic;tetracycline antibiotic,antibiotic efflux,57.2,0.0
+YP_005229510.1,smeC,resistance-nodulation-cell division (RND) antibiotic efflux pump,aminoglycoside antibiotic;cephalosporin;penicillin beta-lactam,antibiotic efflux,43.4,2.0600000000000002e-103
+YP_005229652.1,KPC-2,KPC beta-lactamase,carbapenem;cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,100.0,5.18e-211
+YP_005229680.1,TEM-1,TEM beta-lactamase,cephalosporin;monobactam;penicillin beta-lactam,antibiotic inactivation,100.0,4.78e-208

@@ -1,0 +1,210 @@
+# Slide content — *Metagenome-based Understanding & Exploiting Resistance Genes for New Drug Targets*
+
+**Purpose of this file:** ready-to-design slide content for a 90-min lecture + demonstration. Audience = **non-computational drug-discovery scientists**. This is *content only* — feed it to Claude design to generate the actual deck.
+
+**Design rules used here:**
+- **One claim per slide** (the bold KEY MESSAGE is the whole point of the slide).
+- **Plain language** — no jargon without a one-line translation.
+- **Every slide names a FIGURE** — either a real asset in `figures/` or a `[PLACEHOLDER]` with a description + a suggested public source. Wire the real ones; generate/collect the placeholders.
+
+**Suggested timing:** Slides 1–10 lecture (~35 min) · 11–18 live demo (~40 min) · 19–24 wrap + Q&A (~15 min).
+
+---
+
+## Slide 1 — Title
+**KEY MESSAGE:** Turning the DNA of the microbial world into new antibacterial drugs.
+- Session title, date/time (Thu Aug 27, 10:30–12:00), speakers (TBD), affiliation.
+- Sub-line: *"A hands-on look for drug-discovery scientists — no coding required."*
+- **FIGURE:** `[PLACEHOLDER: hero image]` — stylised soil/gut microbes morphing into a DNA helix and a pill. Source: generate, or a royalty-free microbiome image.
+
+---
+
+## Slide 2 — The problem, part 1
+**KEY MESSAGE:** Drug-resistant bacteria already kill more people than HIV or malaria.
+- ~1.27 million deaths in 2019 were **directly caused** by antibiotic resistance; ~4.95 million were linked to it.
+- Worst-case projection: up to **10 million deaths a year by 2050**.
+- **FIGURE:** `[PLACEHOLDER: big-number stat]` — "1.27M deaths / year" as bold typography, with a small world map. Source: GRAM/*Lancet* 2022 figures (make in design).
+
+---
+
+## Slide 3 — The problem, part 2
+**KEY MESSAGE:** At the same time, the pipeline of new antibiotics has almost dried up.
+- No genuinely new class of antibiotic for the hardest (Gram-negative) bacteria in decades.
+- We keep re-finding the *same* molecules from the *same* few lab-growable soil bacteria.
+- **FIGURE:** `[PLACEHOLDER: discovery timeline]` — timeline of antibiotic classes showing the "discovery void" after ~1987. Source: recreate the well-known "innovation gap" timeline.
+
+---
+
+## Slide 4 — What we actually need
+**KEY MESSAGE:** Drug discovery needs three things at once: new molecules, new targets, and early warning about resistance.
+- New **chemical matter** (compounds).
+- New **molecular targets**.
+- **Foresight**: know resistance is coming *before* it kills a program.
+- **FIGURE:** `[PLACEHOLDER: 3-icon row]` — three simple icons (flask / bullseye / crystal ball). Source: generate.
+
+---
+
+## Slide 5 — Why culturing isn't enough
+**KEY MESSAGE:** About 99% of bacteria have never been grown in a lab — so classical methods can't see them.
+- Everything we know came from the ~1% that grows on a plate.
+- The other 99% = "microbial dark matter" — untouched biology.
+- **FIGURE:** `[PLACEHOLDER: 1% vs 99%]` — one petri dish lit up, a huge dark field of unseen microbes behind it. Source: generate.
+
+---
+
+## Slide 6 — The key idea
+**KEY MESSAGE:** Metagenomics reads the DNA of *all* microbes in a sample at once — no growing required.
+- Take soil / gut / ocean water → extract all DNA → sequence → rebuild genes on a computer.
+- Plain-language definition of "metagenome": *the combined genome of a whole community.*
+- **FIGURE:** `figures/fig_pipeline_funnel.png` `[PLACEHOLDER — build from the ASCII in the notebook Part 2]` — sample → reads → contigs → genes, branching into 3 outputs. Source: design from provided schematic.
+
+---
+
+## Slide 7 — One sample, three treasures
+**KEY MESSAGE:** From a single metagenome you can pull resistance genes, new-drug blueprints, and new targets.
+- **Resistance genes** (the resistome) → protect your program.
+- **Biosynthetic gene clusters (BGCs)** → blueprints for new antibiotics.
+- **Essential/novel genes** → new drug targets.
+- **FIGURE:** `[PLACEHOLDER: 3-branch diagram]` — reuse the funnel's three branches, each with an icon. Source: design.
+
+---
+
+## Slide 8 — The resistome
+**KEY MESSAGE:** The "resistome" is the complete catalogue of resistance genes in a community — including ones not yet in patients.
+- Includes resistance hiding in harmless environmental bacteria.
+- These genes can *jump* into pathogens later.
+- **FIGURE:** `[PLACEHOLDER: gene-transfer cartoon]` — environmental bacterium passing a resistance gene to a pathogen. Source: generate.
+
+---
+
+## Slide 9 — Resistance is ancient
+**KEY MESSAGE:** Antibiotic resistance existed long before we made antibiotics — it's everywhere in nature.
+- Resistance genes were recovered from **30,000-year-old permafrost DNA**.
+- Meaning: nature is a deep, permanent reservoir of resistance.
+- **FIGURE:** `[PLACEHOLDER: permafrost core]` — ice core / ancient-DNA image. Source: royalty-free.
+
+---
+
+## Slide 10 — Why a drug hunter should care
+**KEY MESSAGE:** The resistome does two jobs for you: it *warns* you and it *guides* you.
+- **Warns:** is there already resistance against my drug class? → de-risk early.
+- **Guides:** which targets have *little* resistance? → pick durable ones.
+- **FIGURE:** `[PLACEHOLDER: shield + compass]` — two-panel: warning shield vs guiding compass. Source: generate.
+
+---
+
+## Slide 11 — Section divider: LIVE DEMO
+**KEY MESSAGE:** Now let's actually find resistance genes in real data — live, in your browser.
+- Everything from here runs in a free Google Colab notebook. No install. Nothing to break (results are pre-saved).
+- **FIGURE:** `[PLACEHOLDER: Colab screenshot]` — the notebook title cell. Source: screenshot the delivered notebook.
+
+---
+
+## Slide 12 — The demo in 3 steps
+**KEY MESSAGE:** Find resistance genes in three simple steps: get proteins → search a database → read the profile.
+- 1) Get real proteins from a public genome. 2) Compare them to CARD. 3) Turn matches into a resistance profile.
+- **FIGURE:** `[PLACEHOLDER: 3-step strip]` — proteins → magnifying glass over database → bar chart. Source: design.
+
+---
+
+## Slide 13 — Our data
+**KEY MESSAGE:** We use the real genome of a hospital superbug, *Klebsiella pneumoniae* — a WHO critical-priority pathogen.
+- Public NCBI accession **GCF_000240185.1** (strain HS11286). 5,779 proteins.
+- Small enough to run in seconds, real enough to matter.
+- **FIGURE:** `[PLACEHOLDER: pathogen photo + NCBI badge]` — *K. pneumoniae* micrograph + "NCBI: GCF_000240185.1". Source: royalty-free micrograph.
+
+---
+
+## Slide 14 — Our reference
+**KEY MESSAGE:** We match those proteins against CARD — an expert-curated encyclopedia of resistance genes.
+- CARD = Comprehensive Antibiotic Resistance Database. Each entry: which drug, which mechanism.
+- Fast aligner (DIAMOND) does the matching in under a second.
+- **FIGURE:** `[PLACEHOLDER: CARD logo/screenshot]` — from card.mcmaster.ca. Source: website screenshot.
+
+---
+
+## Slide 15 — The result (headline figure)
+**KEY MESSAGE:** In under one second we found 107 resistance genes across the drug classes that matter.
+- Cephalosporins, penicillins, fluoroquinolones, carbapenems, aminoglycosides… all represented.
+- **FIGURE:** `figures/fig1_resistome_by_class.png` ✅ **REAL — from our verified run.** Bar chart of hits per drug class.
+
+---
+
+## Slide 16 — The scary hit
+**KEY MESSAGE:** This strain carries KPC-2 — an enzyme that destroys carbapenems, our last-resort antibiotics.
+- KPC-2 = a *carbapenemase*. Plus ESBLs (CTX-M-14, TEM-1, SHV-11) that break cephalosporins.
+- Translation for a program: a plain β-lactam here is in serious trouble.
+- **FIGURE:** `[PLACEHOLDER: gene callout]` — zoom card highlighting "KPC-2 — carbapenemase" among the detected genes. Source: design (gene list is in the notebook output).
+
+---
+
+## Slide 17 — The mechanism story
+**KEY MESSAGE:** The bug's #1 defence is pumping drugs back out — a problem for *many* chemotypes at once.
+- Efflux dominates the mechanism count (by far), then reduced permeability, then enzymatic destruction.
+- Translation: permeability/efflux is a whole-cell design challenge, not a one-drug fix.
+- **FIGURE:** `figures/fig2_mechanisms.png` ✅ **REAL — from our verified run.** Mechanism breakdown bar chart.
+
+---
+
+## Slide 18 — So what? (the program decision)
+**KEY MESSAGE:** Read this backwards: pick drug classes and targets where the bug has the *fewest* defences.
+- Many hits against a class = crowded, risky. Few hits = opportunity.
+- The resistome becomes a **selection filter** for durable drugs and targets.
+- **FIGURE:** `[PLACEHOLDER: decision arrow]` — resistome chart → arrow → "prioritise low-resistance classes/targets". Source: design.
+
+---
+
+## Slide 19 — Bonus 1: new compounds
+**KEY MESSAGE:** The same data can reveal brand-new antibiotics that nobody has ever made.
+- Tools like **antiSMASH** find gene clusters (BGCs) that build molecules — including *unknown* ones.
+- Real wins from metagenomes: **malacidins**, **teixobactin**, **clovibactin** — hard for bacteria to resist.
+- **FIGURE:** `[PLACEHOLDER: antiSMASH result]` — a BGC diagram from an antiSMASH report. Source: run one public contig through antismash.secondarymetabolites.org and screenshot.
+
+---
+
+## Slide 20 — Bonus 2: new targets
+**KEY MESSAGE:** Metagenomes also reveal essential bacterial genes that humans don't have — ideal drug targets.
+- Filter for: essential (bug can't live without it) + absent in humans (safe) + novel (dodges old resistance).
+- **FIGURE:** `[PLACEHOLDER: target funnel]` — genes → filter (essential / human-absent / novel) → shortlist. Source: design.
+
+---
+
+## Slide 21 — The one sentence
+**KEY MESSAGE:** Sequence the microbial world → see what resists you, what it can build, and what it can't live without.
+- This single line ties resistance genes → compounds → targets together.
+- **FIGURE:** `[PLACEHOLDER: summary triptych]` — three linked panels (resist / build / need). Source: design.
+
+---
+
+## Slide 22 — What this means for you
+**KEY MESSAGE:** You don't need to run these tools — you need to know they exist and what to ask for.
+- Bring a sample question to a bioinformatician; you now know the vocabulary (resistome, BGC, CARD, MGnify, antiSMASH).
+- The demo notebook is yours to keep and re-run.
+- **FIGURE:** `[PLACEHOLDER: handshake / toolbox]` — biologist + computer, "ask the right question". Source: generate.
+
+---
+
+## Slide 23 — Resources
+**KEY MESSAGE:** Everything shown today is free and public.
+- CARD (card.mcmaster.ca) · MGnify (ebi.ac.uk/metagenomics) · antiSMASH · NCBI · the Colab notebook (link/QR).
+- **FIGURE:** `[PLACEHOLDER: logo wall + QR]` — tool logos + a QR to the notebook. Source: design.
+
+---
+
+## Slide 24 — Thank you / references
+**KEY MESSAGE:** Questions?
+- Speaker contacts.
+- Key references (small print): Murray *Lancet* 2022; D'Costa *Science* 2006 & *Nature* 2011; Alcock CARD *NAR* 2023; Blin antiSMASH *NAR* 2023; Hover malacidins *Nat Microbiol* 2018; Ling teixobactin *Nature* 2015; Shukla clovibactin *Cell* 2023.
+- **FIGURE:** `[PLACEHOLDER: closing image]` — reuse hero. Source: slide 1.
+
+---
+
+### Figure asset inventory
+| Slide | File | Status |
+|---|---|---|
+| 15 | `figures/fig1_resistome_by_class.png` | ✅ real, included |
+| 17 | `figures/fig2_mechanisms.png` | ✅ real, included |
+| 6 | pipeline funnel | build from notebook Part 2 ASCII |
+| 2,3,5,7–14,16,18–23 | placeholders | descriptions above; generate or screenshot from named public sources |
+
+**Note on numbers:** all statistics on real slides (107 genes, KPC-2, efflux-dominant, 5,779 proteins) come from a **verified run** and are reproducible in the notebook. Background epidemiology numbers (1.27M, 10M/2050) should be re-checked against the cited papers before final print.
