@@ -10,7 +10,7 @@
 
 **AMR burden.**
 - ⚠️ ~**1.27 million deaths** *directly attributable* to bacterial AMR in 2019, and ~**4.95 million** *associated* with it (GRAM study, Murray et al., *Lancet* 2022). Rivals/exceeds HIV + malaria combined.
-- ⚠️ Worst-case projection of up to **10 million deaths/year by 2050** (O'Neill AMR Review, 2016). *Note: this figure is a modelled projection and has been debated — present it as "a widely-cited projection," not a fact.*
+- ⚠️ Worst-case projection of up to **10 million deaths/year by 2050** (O'Neill AMR Review, 2016). **Verified as a *modelled worst-case projection*, not an observed estimate** — and formally critiqued as methodologically opaque (Laxminarayan et al., *PLoS Med* 2016, doi:10.1371/journal.pmed.1002184). Present it as "a widely-cited projection," never as a measured fact.
 
 **Discovery gap.**
 - ✅ No structurally novel antibiotic **class** effective against Gram-negative pathogens has reached the clinic in decades (the "discovery void" after the late 1980s).
@@ -38,9 +38,8 @@
 
 **(b) Biosynthetic gene clusters (BGCs) → new compounds.**
 - ✅ Antibiotics are encoded by physically clustered genes (BGCs); tools find these directly in metagenomic contigs, including clusters with no known product (candidate novel compounds).
-- ⚠️ **Malacidins** — a new calcium-dependent antibiotic class discovered by mining **soil eDNA**, culture-independent (Hover et al., *Nat. Microbiol.* 2018).
-- ⚠️ **Teixobactin** — from a previously-uncultured bacterium (via the iChip), targets lipid II; "no detectable resistance" reported (Ling et al., *Nature* 2015). *Technically uncultured-bacterium discovery, adjacent to metagenomics — frame accurately.*
-- ⚠️ **Clovibactin** — from an uncultured bacterium; multi-target cell-wall precursor binding, hard to resist (Shukla et al., *Cell* 2023).
+- ✅ **Malacidins** — a new calcium-dependent antibiotic class discovered by **sequencing soil eDNA directly (culture-independent = true metagenomic)** (Hover et al., *Nat. Microbiol.* 2018). **Use THIS one for the "metagenome → new compound" claim.**
+- ⚠️ **PRECISION (verified — do not get this wrong on stage):** **Teixobactin** (Ling 2015) and **clovibactin** (Shukla 2023) are **NOT metagenomic discoveries.** They come from **cultivating previously-uncultured bacteria** (iChip / NovoBiotic), then purifying the compound from that culture. They hit lipid II with very low resistance-evolution potential, but must be framed as a **sibling "uncultured-isolate" strategy** — not eDNA metagenomics. Do **not** lump them with malacidins.
 
 **(c) Essential / novel pathways → new targets.**
 - ✅ Reconstructed genomes (MAGs) expose enzymes/pathways — including ones absent in humans — that can be prioritised as selective, druggable targets beyond the classic PBP/gyrase/ribosome set.
@@ -58,6 +57,19 @@
 | **antiSMASH** | BGC mining | Web server + CLI; classifies BGCs, flags novel clusters. | Blin et al., *NAR* 2023 (v7) |
 | BiG-SLiCE / DeepBGC | large-scale / ML BGC analysis | mentioned as scale-up options. | — |
 | MEGAHIT / Prodigal / MetaBAT2 | assembly / gene-calling / binning | conceptual pipeline stages (not run live). | — |
+
+## 5b. Is our demo a "real" pipeline? (standard-pipeline positioning)
+
+**Verified honest answer: every stage uses a field-standard/champion tool; the specific assembly is our fail-safe, demo-sized version — not a single branded pipeline.**
+
+| Stage | Named field standards | What the demo runs | Simplification? |
+|---|---|---|---|
+| Assembly → gene calling | **nf-core/mag**, MetaWRAP, ATLAS, MGnify pipeline (MEGAHIT + Prodigal) | starts from predicted proteins | (conceptual only) |
+| AMR gene detection | **CARD/RGI**, **AMRFinderPlus**, ABRicate, **AMR++**, hAMRonization | DIAMOND vs CARD protein FASTA | ⚠️ DIAMOND-direct is a **proxy for RGI** (same genes; RGI adds curated Perfect/Strict/Loose cut-offs) |
+| BGC / new compounds | **antiSMASH** (+ BiG-SLiCE, DeepBGC) | antiSMASH web | none |
+| Target identification | **subtractive genomics** (host-homology subtraction + DEG essentiality + druggability) | DIAMOND vs human proteome + curated essential-target shortlist | ⚠️ essentiality is a **curated shortlist**, not a full DEG-database screen |
+
+**Reviewer-proof statement:** *"We compose individually-standard tools (CARD, DIAMOND, antiSMASH, subtractive genomics) into a fail-safe teaching pipeline. Two stages are deliberately simplified for a 90-min non-computational demo — DIAMOND-direct proxies RGI, and target triage uses a curated essential shortlist — both flagged in-line."* This is defensible; it is not an overclaim of novelty.
 
 ## 6. Public data sources for the demo
 - **Demo proteome used:** NCBI `GCF_000240185.1` — *Klebsiella pneumoniae* HS11286 (real MDR isolate). Small, reproducible, resistome-rich.
@@ -80,4 +92,4 @@
 13. Crofts TS, Gasparrini AJ, Dantas G. Next-generation approaches to understand and combat the antibiotic resistome. *Nat. Rev. Microbiol.* 2017. doi:10.1038/nrmicro.2017.28
 
 ## 8. Provenance & honesty note
-Compiled 2026-07-01 as grounding for the tutorial. Two automated web-research passes (~40 searches) informed scope, but their raw notes did not surface cleanly, so this dossier is **authored from established domain knowledge and should be treated as a well-informed draft, not a systematic literature review.** Anything going on a printed slide should be checked against the primary source. To upgrade this into a rigorous review, run a fresh literature pass (e.g. `/lit`) seeded with the references above.
+Compiled 2026-07-01 as grounding for the tutorial, then **hardened by a dedicated literature-verification pass (2026-07-01):** all 13 core citations checked against primary sources — **every DOI, author, and year confirmed correct.** Two substantive corrections were applied and propagated to the notebook + slides: (1) teixobactin/clovibactin are **uncultured-isolate** discoveries, not metagenomic; (2) the O'Neill 10M/2050 figure is a **modelled projection** (Laxminarayan 2016 critique). Full verification log: `.lit_verification.md` (untracked working file). Remaining ⚠️ tags are wording-precision reminders, not factual doubts. Numbers from the demo pipeline (107 AMR genes, 87.5% selectivity pool, target list) are separately reproducible via the notebook.

@@ -36,13 +36,20 @@
 ## Pinned parameters (do not bump without re-verifying)
 `DIAMOND_VER = v2.1.9` · `NCBI_ACC = GCF_000240185.1` · CARD = `latest` bundle · search thresholds above.
 
+## Done in v0.2 (2026-07-01, `/cc` upgrade cycle — tickets T1–T8)
+- [x] **T2/T5.5** real **target triage** (subtractive genomics): DIAMOND vs human proteome → 5,056/5,779 = 87.5% no-human-homolog; validated targets FtsZ/MurA/LpxC/FabI/Alr/DdlB human-absent, GyrB not. Real `fig3`.
+- [x] **T4** resistome caveat ("DB absence ≠ resistance-proof") in notebook Part 5 + slide 18.
+- [x] **T5** literature accuracy fixes (verified): teixobactin/clovibactin = uncultured-isolate not metagenomic; O'Neill = modelled projection; "not yet cultured"; AMRFinderPlus 2021.
+- [x] **T8** standard-pipeline positioning table (notebook Part 2 + BACKGROUND §5b + slide 20b).
+- [x] **T1** real-metagenome pathway documented (MGnify `MGYS00006862` recipe; isolate stays the fail-safe pre-run backbone).
+- [x] **T6** re-verified: notebook regenerated, new cell executes, embedded fallback intact.
+
 ## Open tasks (good next steps)
 - [ ] Fill in **lecturer / demonstrator names** (notebook Part 6 + slide 1). *Organizers asked for this.*
-- [ ] Re-verify background epidemiology numbers (1.27M deaths, 10M/2050) against Murray *Lancet* 2022 / O'Neill 2016.
+- [ ] **T3** — capture a real **antiSMASH** screenshot (slide 19) by uploading one public contig to antismash.secondarymetabolites.org. *(Cannot be automated headlessly — presenter action.)*
 - [ ] Build the **pipeline-funnel figure** (slide 6) from the ASCII in notebook Part 2.
-- [ ] Capture a real **antiSMASH result** screenshot (slide 19) by uploading one public contig to antismash.secondarymetabolites.org.
-- [ ] Generate the deck from `SLIDE_CONTENT.md` via Claude design; drop real figures into slides 15 & 17.
-- [ ] (Optional) Add a second accession comparison (e.g. *A. baumannii* `GCF_008632635.1`) to show resistome differences between species.
+- [ ] Generate the deck from `SLIDE_CONTENT.md` via Claude design; drop real figures into slides 15/17/20.
+- [ ] (Optional) Run the MGnify `MGYS00006862` metagenome live as "Act 2" if a small analysis is picked.
 
 ## Guardrails (don't break these)
 - Keep the **embedded fallback** in notebook §3.4. It is the reason the live demo can't fail.

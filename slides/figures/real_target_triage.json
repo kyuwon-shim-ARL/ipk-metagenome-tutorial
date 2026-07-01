@@ -1,0 +1,43 @@
+{
+ "total": 5779,
+ "with_human": 723,
+ "no_human": 5056,
+ "selective_pct": 87.5,
+ "targets": [
+  {
+   "name": "FtsZ (cell division)",
+   "protein": "YP_005225116.1",
+   "selective": true
+  },
+  {
+   "name": "MurA (peptidoglycan)",
+   "protein": "YP_005229038.1",
+   "selective": true
+  },
+  {
+   "name": "LpxC (LPS/lipid A)",
+   "protein": "YP_005224548.1",
+   "selective": true
+  },
+  {
+   "name": "GyrB (DNA gyrase)",
+   "protein": "YP_005229575.1",
+   "selective": false
+  },
+  {
+   "name": "FabI (fatty acid, triclosan)",
+   "protein": "YP_005226494.1",
+   "selective": true
+  },
+  {
+   "name": "Alr (D-Ala racemase)",
+   "protein": "YP_005224577.1",
+   "selective": true
+  },
+  {
+   "name": "DdlB (D-Ala-D-Ala ligase)",
+   "protein": "YP_005225113.1",
+   "selective": true
+  }
+ ]
+}

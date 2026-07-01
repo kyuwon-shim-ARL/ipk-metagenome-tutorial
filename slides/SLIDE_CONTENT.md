@@ -150,6 +150,7 @@
 **KEY MESSAGE:** Read this backwards: pick drug classes and targets where the bug has the *fewest* defences.
 - Many hits against a class = crowded, risky. Few hits = opportunity.
 - The resistome becomes a **selection filter** for durable drugs and targets.
+- **⚠️ One honest caveat (put it on the slide):** *no resistance gene in the database ≠ resistance-proof* — bacteria can still evolve resistance de novo. A thin *known* resistome means *plausibly more durable*, not invincible.
 - **FIGURE:** `[PLACEHOLDER: decision arrow]` — resistome chart → arrow → "prioritise low-resistance classes/targets". Source: design.
 
 ---
@@ -157,15 +158,24 @@
 ## Slide 19 — Bonus 1: new compounds
 **KEY MESSAGE:** The same data can reveal brand-new antibiotics that nobody has ever made.
 - Tools like **antiSMASH** find gene clusters (BGCs) that build molecules — including *unknown* ones.
-- Real wins from metagenomes: **malacidins**, **teixobactin**, **clovibactin** — hard for bacteria to resist.
-- **FIGURE:** `[PLACEHOLDER: antiSMASH result]` — a BGC diagram from an antiSMASH report. Source: run one public contig through antismash.secondarymetabolites.org and screenshot.
+- Real win from **true metagenomics**: **malacidins** (soil eDNA, 2018). *(Teixobactin/clovibactin are the sibling "grow-the-unculturable" route — do NOT call them metagenomic.)*
+- **FIGURE:** `[PLACEHOLDER: antiSMASH result]` — a BGC diagram from an antiSMASH report. **Cannot be auto-generated headlessly — presenter uploads one public contig to antismash.secondarymetabolites.org and screenshots (recipe in notebook Part 4).**
 
 ---
 
-## Slide 20 — Bonus 2: new targets
-**KEY MESSAGE:** Metagenomes also reveal essential bacterial genes that humans don't have — ideal drug targets.
-- Filter for: essential (bug can't live without it) + absent in humans (safe) + novel (dodges old resistance).
-- **FIGURE:** `[PLACEHOLDER: target funnel]` — genes → filter (essential / human-absent / novel) → shortlist. Source: design.
+## Slide 20 — Bonus 2: new targets (SHOWN ON REAL DATA)
+**KEY MESSAGE:** ~87% of this superbug's proteins have **no human counterpart** — a huge selective target space, and the validated essential targets sit right in it.
+- Method = **subtractive genomics** (a real, published approach): pathogen proteins − human homologs → selective pool; intersect with essential genes.
+- Real result: **5,056 / 5,779 proteins have no human homolog.** FtsZ, MurA, LpxC, FabI, Alr, DdlB = all human-absent (selective). **GyrB has a human homolog** → explains gyrase-inhibitor toxicity risk.
+- **FIGURE:** `figures/fig3_target_triage.png` ✅ **REAL — from our verified DIAMOND-vs-human run.** Donut (selectivity %) + validated-target selectivity bars.
+
+---
+
+## Slide 20b — "Is this a real pipeline?" (credibility)
+**KEY MESSAGE:** Every step you just saw uses a field-standard tool — we assembled a fail-safe, demo-sized version of what real labs run.
+- AMR detection → **CARD/RGI, AMRFinderPlus, AMR++**. BGC → **antiSMASH**. Targets → **subtractive genomics**. Assembly → **nf-core/mag, MGnify**.
+- Two honest simplifications: DIAMOND-direct **proxies RGI** (same genes); target triage uses a **curated essential shortlist**, not a full DEG screen.
+- **FIGURE:** `[PLACEHOLDER: standard-vs-demo table]` — two columns "field standard" vs "what we ran". Source: design from BACKGROUND.md §5b.
 
 ---
 
@@ -204,7 +214,9 @@
 |---|---|---|
 | 15 | `figures/fig1_resistome_by_class.png` | ✅ real, included |
 | 17 | `figures/fig2_mechanisms.png` | ✅ real, included |
+| 20 | `figures/fig3_target_triage.png` | ✅ real, included (subtractive-genomics result) |
 | 6 | pipeline funnel | build from notebook Part 2 ASCII |
-| 2,3,5,7–14,16,18–23 | placeholders | descriptions above; generate or screenshot from named public sources |
+| 19 | antiSMASH result | ⚠️ presenter screenshots live (cannot be auto-generated headlessly) |
+| 2,3,5,7–14,16,18,20b,21–23 | placeholders | descriptions above; generate or screenshot from named public sources |
 
-**Note on numbers:** all statistics on real slides (107 genes, KPC-2, efflux-dominant, 5,779 proteins) come from a **verified run** and are reproducible in the notebook. Background epidemiology numbers (1.27M, 10M/2050) should be re-checked against the cited papers before final print.
+**Note on numbers (verified 2026-07-01):** all statistics on "real" slides — 107 AMR genes, KPC-2, efflux-dominant, 5,779 proteins, **87.5% no-human-homolog selectivity pool** — come from a **verified run** and reproduce in the notebook. Background epidemiology (1.27M deaths ✓, 10M/2050 = **modelled projection**) confirmed against primary sources; keep the "projection" caveat on slide 2.
